@@ -1,0 +1,15 @@
+{
+  "name": "xo",
+  "owner": {
+    "name": "Rémy Gendron",
+    "url": "https://github.com/starman-cloud"
+  },
+  "description": "XO: an executive officer for every member of your team. Built for Claude.",
+  "plugins": [
+    {
+      "name": "xo",
+      "source": "./plugins/xo",
+      "description": "Gives every member of the organization their own XO: a personal agent with a shared boot sequence and a persona each user builds and grows."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "xo",
+  "displayName": "XO",
+  "version": "22",
+  "description": "An executive officer for every member of your team. Built for Claude.",
+  "author": {
+    "name": "Rémy Gendron",
+    "url": "https://github.com/starman-cloud"
+  }
+}
